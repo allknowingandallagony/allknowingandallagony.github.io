@@ -33,6 +33,11 @@
             cursor: url(assets/cursor.png), auto !important;
         }
 
+        ::before,
+        ::after {
+            pointer-events: none;
+        }
+
         p {
             text-align: left;
             margin: 0;
@@ -50,7 +55,7 @@
             font-family: magazine;
             font-size: 1.8em;
             font-weight: normal;
-            letter-spacing: -3px;
+            letter-spacing: 1px;
             display: inline-block;
             transform: translateY(-10px);
             color: black;
@@ -60,6 +65,11 @@
             text-decoration-style: dotted;
             text-shadow: 1px 2px #0000004d;
             text-decoration-thickness: 5px;
+            transition: .2s;
+        }
+
+        h1 .title:hover {
+            letter-spacing: 10px;
         }
 
         h1 .at {
@@ -91,6 +101,10 @@
             text-shadow: 2px 0 white, 3px 0, 0 -2px white, 0 -2px;
         }
 
+        h2:hover i {
+            font-style: normal;
+        }
+
         a {
             color: black;
             text-decoration: none;
@@ -111,6 +125,13 @@
             border: 1px solid #00000080;
         }
 
+        ul,
+        li {
+            padding: 0;
+            margin: 0;
+            list-style-type: none;
+        }
+
         .flex {
             position: relative;
             display: flex;
@@ -125,7 +146,6 @@
             justify-self: center;
             text-align: -moz-center;
             text-align: -webkit-center;
-            margin-top: 65px;
         }
 
         .container {
@@ -133,7 +153,8 @@
             height: fit-content;
             position: relative;
         }
-
+        
+        /*
         .container::before {
             content: "";
             position: absolute;
@@ -163,6 +184,7 @@
             animation: spin 60s linear infinite;
             opacity: 50%;
         }
+        */
 
         .star-1 {
             position: absolute;
@@ -188,7 +210,7 @@
 
         .container-contain {
             width: 500px;
-            height: 500px;
+            height: 515px;
             border: 4px double;
             background: url(assets/lace.png) top center repeat-x, white;
             background-size: 155%, auto;
@@ -229,6 +251,7 @@
             top: -50px;
             transform: scaleX(-1);
             height: 230px;
+            pointer-events: none;
         }
 
         #piano {
@@ -247,8 +270,9 @@
             top: 87px;
             left: 0px;
             padding: 10px;
-            background: white;
+            background: linear-gradient(to bottom, white 20%, #aeb0bb85 38%, #c7c9cb82 42%, #e1e1e587, white), white;
             background-clip: padding-box;
+            box-shadow: inset 0 0 0 1px #000, inset 0 0 0 3px white, inset 0 0 0 4px #aeb0bb;
             z-index: 1;
         }
 
@@ -310,10 +334,11 @@
             transform: scaleX(-1);
             filter: brightness(1.15) drop-shadow(2px 0 white) drop-shadow(-2px 0 white) drop-shadow(0 2px white) drop-shadow(0 -2px white) drop-shadow(1px 0 black) drop-shadow(-1px 0 black) drop-shadow(0 1px black) drop-shadow(0 -1px black);
             animation: jerky 0.5s infinite;
+            pointer-events: none;
         }
 
         .lower {
-            height: 153px;
+            height: 167px;
             border-top: 0;
             gap: 10px;
             padding: 10px;
@@ -329,12 +354,11 @@
             background: url(assets/lace3.png) top center repeat-x;
             background-size: 200%;
             filter: drop-shadow(0 2px #000000d1);
-            z-index: -0;
+            z-index: 1;
         }
 
-        nav,
         .content {
-            border: 1px solid;
+            border: 1px solid #000000b8;
         }
 
         nav {
@@ -343,6 +367,76 @@
 
         .content {
             width: 292px;
+        }
+
+        nav ul {
+            margin-top: 16px;
+            border-radius: 5px;
+            position: relative;
+        }
+
+        nav ul:hover {
+            z-index: 1;
+        }
+
+        .link {
+            width: 100%;
+            display: block;
+            border: 1px outset black;
+            background: linear-gradient(to bottom, white 40%, #aeb0bb 44%, #c7c9cb 58%, #e1e1e5), white;
+            box-shadow: inset 0 0 3px 3px white;
+            text-align: left;
+            padding: 2px 0;
+            padding-left: 25px;
+            position: relative;
+        }
+
+        .link:hover {
+            text-decoration: none;
+            text-transform: uppercase;
+        }
+
+        .link:active {
+            border: 1px inset black;
+        }
+
+        nav li .link::before {
+            position: absolute;
+            content: "";
+            left: 4px;
+            width: 20px;
+            height: 17px;
+            background: url(assets/crown.png) top left no-repeat;
+            background-size: contain;
+            top: 0;
+        }
+
+        nav li .link:hover::before {
+            background: url(assets/crown2.gif) top left no-repeat;
+            background-size: contain;
+        }
+
+        nav li:nth-child(1) .link::before,
+        nav li:nth-child(2) .link::before {
+            position: absolute;
+            content: "";
+            left: 4px;
+            width: 20px;
+            height: 17px;
+            background: url(assets/folder.png) top left no-repeat;
+            background-size: contain;
+            top: 0;
+        }
+
+        nav li:nth-child(1) .link:hover::before,
+        nav li:nth-child(2) .link:hover::before {
+            background: url(assets/bubble.webp) top left no-repeat;
+            background-size: contain;
+        }
+
+        .offsite {
+            font-size: .7em;
+            font-weight: normal;
         }
 
         @keyframes jerky {
@@ -373,6 +467,8 @@
             }
         }
     </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/fontawesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/solid.min.css">
 </head>
 
 <body>
@@ -385,9 +481,7 @@
                 <section class="upper flex">
                     <h2><i>hello</i> world!</h2>
                     <div class="box">
-                        <img id="charm"
-                            src="assets/cross.gif"
-                            style="float: right;" />
+                        <img id="charm" src="assets/cross.gif" style="float: right;" />
                         <p>text goes here</p>
                     </div>
                     <img id="mikoto" src="assets/image.png" />
@@ -395,20 +489,45 @@
                 </section>
                 <section class="middle">
                     <div class="middle-contain flex">
-                        <img
-                            src="assets/mikotofan.webp" />
+                        <img src="assets/mikotofan.webp" />
                         <img src="assets/miko.png" style="width: 100px;" />
                     </div>
                     <img id="aww" src="assets/image2.png" />
                 </section>
                 <section class="lower flex">
-                    <nav></nav>
+                    <nav>
+                        <ul>
+                            <li>
+                                <a class="link" href="#">tab 1</a>
+                            </li>
+                            <li>
+                                <a class="link" href="#">tab 2</a>
+                            </li>
+                            <li>
+                                <a class="link" href="https://insomni4c.straw.page/" target="_blank">strawpage <i
+                                        class="fa-solid fa-arrow-up-right-from-square offsite"></i></a>
+                            </li>
+                            <li>
+                                <a class="link" href="https://www.last.fm/user/sunnynaxa" target="_blank">lastfm <i
+                                        class="fa-solid fa-arrow-up-right-from-square offsite"></i></a>
+                            </li>
+                            <li>
+                                <a class="link" href="https://spacehey.com/heliosphere" target="_blank">spacehey <i
+                                        class="fa-solid fa-arrow-up-right-from-square offsite"></i></a>
+                            </li>
+                            <li>
+                                <a class="link" href="https://discordid.netlify.app/?id=1477890186401550426"
+                                    target="_blank">discord <i
+                                        class="fa-solid fa-arrow-up-right-from-square offsite"></i></a>
+                            </li>
+                        </ul>
+                    </nav>
                     <div class="content"></div>
                 </section>
             </div>
-            <footer style="display: inline-block; transform:translateY(5px);"><img
-                    src="assets/pillpacket.webp" />
-                <a href="">sign my guestbook?</a></footer>
+            <footer style="display: inline-block; transform:translateY(5px);"><img src="assets/pillpacket.webp" />
+                <a href="">sign my guestbook?</a>
+            </footer>
         </main>
 
         <script type="text/javascript" 1>
