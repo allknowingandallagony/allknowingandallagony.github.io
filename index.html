@@ -21,7 +21,7 @@
         }
 
         body {
-            font-family: Ms Gothic, monospace;
+            font-family: Ms Gothic, sans-serif;
             font-size: 15px;
             margin: 0 auto;
             padding: 0;
@@ -41,6 +41,7 @@
         p {
             text-align: left;
             margin: 0;
+            letter-spacing: -1px;
         }
 
         h1 {
@@ -116,8 +117,8 @@
             font-style: italic;
         }
 
-        footer a {
-            font-size: 1.2em;
+        footer {
+            font-size: .9em;
             font-weight: bold;
         }
 
@@ -189,13 +190,13 @@
 
         .star-1 {
             position: absolute;
-            top: 115px;
-            left: -80px;
-            width: 150px;
-            height: 150px;
+            top: 110px;
+            left: -120px;
+            width: 200px;
+            height: 200px;
             clip-path: polygon(84.23% 86.45%, 52.63% 70.83%, 25.91% 93.82%, 31% 58.94%, 0.89% 40.63%, 35.62% 34.69%, 43.73% 0.39%, 60.12% 31.6%, 95.24% 28.71%, 70.63% 53.94%);
             z-index: -11111;
-            background: linear-gradient(to bottom, #000000a6, #808080d1, white), white;
+            background: linear-gradient(to bottom, #00000038, #808080d1, white), white;
         }
 
         .star-2 {
@@ -203,10 +204,26 @@
             background: linear-gradient(to bottom, #000000a6, #808080d1, white), white;
             z-index: -11111;
             position: absolute;
-            bottom: 60px;
-            right: -90px;
-            width: 150px;
-            height: 150px;
+            bottom: 45px;
+            right: -130px;
+            width: 200px;
+            height: 200px;
+        }
+
+        .music {
+            width: 180px;
+            height: 300px;
+            border: 1px solid;
+            position: absolute;
+            left: -70px;
+            bottom: 51px;
+            border-radius: 10px;
+            transition: .2s;
+            background: white;
+        }
+
+        .music:hover {
+            left: -175px;
         }
 
         .container-contain {
@@ -264,11 +281,12 @@
 
         .box {
             border: 8px solid;
+            border: 8px solid;
             border-image: url(assets/border.png) 5 round;
             width: 315px;
-            height: 135px;
+            height: 140px;
             position: absolute;
-            top: 87px;
+            top: 84px;
             left: 0px;
             padding: 10px;
             background: linear-gradient(to bottom, white 20%, #aeb0bb85 38%, #c7c9cb82 42%, #e1e1e587, white), white;
@@ -358,16 +376,63 @@
             z-index: 1;
         }
 
-        .content {
-            border: 1px solid #000000b8;
-        }
-
         nav {
             width: 180px;
         }
 
         .content {
             width: 292px;
+            border: 1px solid #000000b8;
+            padding: 5px;
+            background: linear-gradient(to bottom, white 30%, #e1e1e5 51%, #aeb0bb1c);
+            box-shadow: inset 0 0 0 2px #ffffff, inset 0 0 0 3px #000000;
+        }
+
+        .content-contain {
+            position: relative;
+            width: 100%;
+            height: 100%;
+        }
+
+        .status {
+            position: relative;
+            justify-content: center;
+            height: 110px;
+            width: 100%;
+            border: 1px dashed;
+            border-radius: 3px;
+            gap: 5px;
+            justify-self: center;
+            box-shadow: inset 0 0 1px 2px #c7c9cb, inset 0 0 0 5px white;
+        }
+
+        .status::before {
+            content: "";
+            position: absolute;
+            top: 0px;
+            left: -13px;
+            width: 103%;
+            height: 103%;
+            border: 10px solid;
+            border-top: 0;
+            border-image: url(assets/cloud.png) 50 round;
+        }
+
+        .imood {
+            text-align: center;
+            text-decoration: underline;
+            text-decoration-style: dashed;
+        }
+
+        #listening #img {
+            border: 1px solid;
+            width: 70px;
+            height: 70px;
+            background-size: cover;
+        }
+
+        #trackName {
+            margin: 0;
         }
 
         nav ul {
@@ -443,6 +508,31 @@
             font-weight: normal;
         }
 
+        /* anchor tabs */
+
+        .tabcontent {
+            text-align: left;
+            padding: 5px;
+            padding-top: 15px;
+            width: 100%;
+            height: 100%;
+        }
+
+        /* Initially we hide all articles but the default one */
+        .tabcontent:not(:last-of-type) {
+            display: none;
+        }
+
+        /* If an article is :target we display it ... */
+        .tabcontent:target {
+            display: block;
+        }
+
+        /* ... and we hide the default article */
+        .tabcontent:target~.tabcontent:last-of-type {
+            display: none;
+        }
+
         @keyframes jerky {
             0% {
                 transform: scaleX(-1)rotate(2deg);
@@ -481,12 +571,19 @@
             <div class="star-1"></div>
             <div class="star-2"></div>
             <h1><span class="title">fuchi</span> <span class="at">@</span> <span class="github">nya.je</span></h1>
+
+            <aside class="music">
+            </aside>
+
             <div class="container-contain flex flex-col">
                 <section class="upper flex">
                     <h2><i>hello</i> world!</h2>
                     <div class="box">
                         <img id="charm" src="assets/cross.gif" style="float: right;" />
-                        <p>text goes here</p>
+                        <p><img src="assets/144940ad.gif" /> hai welcome to one of my
+                            little webbed sites! im helios/esu,
+                            you may also know me as sunny. im just some guy in the internet seeking refuge from reality
+                            and trying to find my own place here =͟͟͞͞(꒪ᗜ꒪ ‧̣̥̇)</p>
                     </div>
                     <img id="mikoto" src="assets/image.png" />
                     <img id="piano" src="assets/piano.png" />
@@ -502,10 +599,10 @@
                     <nav>
                         <ul>
                             <li>
-                                <a class="link" href="#">tab 1</a>
+                                <a class="link" href="#now">now!</a>
                             </li>
                             <li>
-                                <a class="link" href="#">tab 2</a>
+                                <a class="link" href="#info">info</a>
                             </li>
                             <li>
                                 <a class="link" href="https://insomni4c.straw.page/" target="_blank">strawpage <i
@@ -526,15 +623,76 @@
                             </li>
                         </ul>
                     </nav>
-                    <div class="content"></div>
+                    <div class="content">
+                        <div class="content-contain">
+                            <section class="tabcontent" id="now">
+                                <div class="status flex flex-col">
+                                    <div class="imood"><b>feeling</b> <img height="15" width="80"
+                                            src="https://moods.imood.com/display/uname-heliossxd/trans-1/imood.gif"
+                                            alt="The current mood of heliossxd at www.imood.com">
+                                    </div>
+                                    <div id="listening"></div>
+                                </div>
+                            </section>
+                            <section class="tabcontent" id="info">
+                                hi
+                            </section>
+                        </div>
+                    </div>
                 </section>
             </div>
-            <footer style="display: inline-block; transform:translateY(5px);"><img src="assets/pillpacket.webp" />
-                <a href="">sign my guestbook?</a>
+            <footer style="display: inline-block; transform:translateY(5px);">
+                <span style="font-family: sans-serif;">&copy;</span> hosted on github <img
+                    src="assets/pillpacket.webp" /> <a href="">sign my guestbook?</a>
             </footer>
         </main>
 
-        <script type="text/javascript" 1>
+        <script>
+            const USERNAME = "sunnynaxa"; // Put your LastFM username here
+            const BASE_URL = `https://lastfm-last-played.biancarosa.com.br/${USERNAME}/latest-song`;
+
+            const getTrack = async () => {
+                const request = await fetch(BASE_URL);
+                const json = await request.json();
+                let status
+
+                let isPlaying = json.track['@attr']?.nowplaying || false;
+
+                if (!isPlaying) {
+                    // Trigger if a song isn't playing
+                    return;
+                } else {
+                    // Trigger if a song is playing
+                }
+
+                // Values:
+                // COVER IMAGE: json.track.image[1]['#text']
+                // TITLE: json.track.name
+                // ARTIST: json.track.artist['#text']
+
+                let defaultcover = "assets/midkoto.jpg";
+                let albumcover = json.track.image[1]["#text"] || defaultcover;
+
+                document.getElementById("listening").innerHTML = `
+                <div class="flex" style="justify-content:center; gap:5px;">
+                   <div id="img"></div>
+                   <div class="flex flex-col" style="max-width:155px;">
+                       <div id="trackInfo">
+                           <h3 id="trackName">${json.track.name}</h3>
+                           <p id="artistName">${json.track.artist['#text']}</p>
+                       </div>
+                   </div>
+                </div>
+               `
+
+                document.getElementById("img").style.backgroundImage = `url(${albumcover})`
+            };
+
+            getTrack();
+            setInterval(() => { getTrack(); }, 10000);
+        </script>
+
+        <script type="text/javascript">
             // <![CDATA[
             var speed = 40; // lower number for faster
             var flakes = 33; // number of flakes falling at a time
