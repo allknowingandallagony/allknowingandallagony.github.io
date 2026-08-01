@@ -48,7 +48,7 @@
             position: relative;
             letter-spacing: 2px;
             font-family: Curs;
-            top: 20px;
+            top: 10px;
         }
 
         h1 .title {
@@ -81,6 +81,7 @@
         }
 
         h1 .github {
+            letter-spacing: 5px;
             text-shadow: 2px 0 white, -2px 0 white, 0 -2px white, 0 2px white, 3px 0 black, -3px 0 black, 0 -3px black, 0 3px black, 3px 3px black, -3px -3px black, 3px -3px black, -3px 3px black, 6px 5px #666666, 0px 5px #666666, 3px 5px #666666;
         }
 
@@ -153,7 +154,7 @@
             height: fit-content;
             position: relative;
         }
-        
+
         /*
         .container::before {
             content: "";
@@ -222,7 +223,7 @@
             corner-top-right-shape: unset;
             position: relative;
             margin-top: 38px;
-            filter: drop-shadow(0 0 5px rgba(0, 0, 0, 0.176));
+            filter: drop-shadow(0 0 3px rgba(0, 0, 0, 40%));
         }
 
         .container-contain::before {
@@ -394,10 +395,13 @@
         .link:hover {
             text-decoration: none;
             text-transform: uppercase;
+            font-weight: bold;
+            font-style: normal;
         }
 
         .link:active {
             border: 1px inset black;
+            background: linear-gradient(to top, white 40%, #aeb0bb 44%, #c7c9cb 58%, #e1e1e5), white;
         }
 
         nav li .link::before {
@@ -512,7 +516,7 @@
                                         class="fa-solid fa-arrow-up-right-from-square offsite"></i></a>
                             </li>
                             <li>
-                                <a class="link" href="https://spacehey.com/heliosphere" target="_blank">spacehey <i
+                                <a class="link" href="https://monopoisoned.sprout.spot" target="_blank">sprout.spot <i
                                         class="fa-solid fa-arrow-up-right-from-square offsite"></i></a>
                             </li>
                             <li>
