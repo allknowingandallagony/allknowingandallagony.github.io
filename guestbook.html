@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>glazebook</title>
+    <script src="https://u.widget.st/ar.js"></script>
+    <style>
+        @font-face {
+            font-family: magazine;
+            src: url(assets/MagazineLetterByBrntlbrnl-Regular.ttf);
+        }
+
+        @font-face {
+            font-family: Curs;
+            src: url(assets/Cursive.ttf);
+        }
+
+        @font-face {
+            font-family: redaction-50;
+            src: url(assets/redaction-50-latin-700-normal.ttf);
+        }
+
+        body {
+            font-family: Ms Gothic, sans-serif;
+            font-size: 15px;
+            margin: 0 auto;
+            padding: 0;
+        }
+
+        * {
+            box-sizing: border-box;
+            image-rendering: pixelated;
+            cursor: url(assets/cursor.png), auto !important;
+        }
+
+        ::before,
+        ::after {
+            pointer-events: none;
+        }
+
+        a {
+            color: black;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+            font-style: italic;
+        }
+
+        .all-wrap {
+            text-align: -webkit-center;
+            text-align: -moz-center;
+            justify-self: center;
+            align-self: center;
+        }
+
+        .container {
+            width: 500px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="all-wrap">
+        <a href="index.html">click to go back home</a>
+        <br>
+        <br>
+        <div class="container">
+            <ws-widget width="100%" height="100%" name="guestbook" type="comments" iid="268"></ws-widget>
+        </div>
+    </div>
+</body>
+
+</html>
