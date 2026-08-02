@@ -428,6 +428,7 @@
             border: 1px solid;
             width: 70px;
             height: 70px;
+            background:url(assets/mikoto-kayano-milgram.gif);
             background-size: cover;
         }
 
@@ -631,7 +632,17 @@
                                             src="https://moods.imood.com/display/uname-heliossxd/trans-1/imood.gif"
                                             alt="The current mood of heliossxd at www.imood.com">
                                     </div>
-                                    <div id="listening"></div>
+                                    <div id="listening">
+                                        <div class="flex" style="justify-content:center; gap:5px;">
+                                            <div id="img"></div>
+                                            <div class="flex flex-col" style="max-width:155px;">
+                                                <div id="trackInfo">
+                                                    <h3 id="trackName">Not playing</h3>
+                                                    <p id="artistName">Unspecified</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
                                 </div>
                             </section>
                             <section class="tabcontent" id="info">
@@ -673,8 +684,9 @@
                 let defaultcover = "assets/midkoto.jpg";
                 let albumcover = json.track.image[1]["#text"] || defaultcover;
                 let titletrack = json.track.name || "Unspecified";
-                let artisttrack = json.track.artist['#text'] || "Unspecified"
+                let artisttrack = json.track.artist['#text'] || "Unspecified";
 
+                /*
                 document.getElementById("listening").innerHTML = `
                 <div class="flex" style="justify-content:center; gap:5px;">
                    <div id="img"></div>
@@ -686,7 +698,10 @@
                    </div>
                 </div>
                `
+               */
 
+                document.getElementById("trackName").innerHTML = json.track.name
+                document.getElementById("artistName").innerHTML = json.track.artist['#text']
                 document.getElementById("img").style.backgroundImage = `url(${albumcover})`
             };
 
