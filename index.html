@@ -45,6 +45,30 @@
             letter-spacing: -1px;
         }
 
+        dl,
+        dd {
+            margin: 0;
+        }
+
+        dt {
+            font-family: redaction-50;
+            font-weight: bold;
+            font-size: 1.5em;
+            text-transform: capitalize;
+            text-decoration: underline;
+            text-decoration-style: dashed;
+        }
+
+        dd {
+            backdrop-filter: contrast(115%);
+            border: 1px solid#00000033;
+            padding: 3px;
+        }
+
+        dl:not(dt img) img {
+            filter: grayscale(1)
+        }
+
         h1 {
             font-size: 2.6em;
             position: relative;
@@ -110,11 +134,10 @@
 
         a {
             color: black;
-            text-decoration: none;
         }
 
         a:hover {
-            text-decoration: underline;
+            text-decoration-style: dashed;
             font-style: italic;
         }
 
@@ -641,6 +664,7 @@
             padding: 2px 0;
             padding-left: 25px;
             position: relative;
+            text-decoration: none;
         }
 
         .link:hover {
@@ -687,6 +711,11 @@
         nav li:nth-child(2) .link:hover::before {
             background: url(assets/bubble.webp) top left no-repeat;
             background-size: contain;
+        }
+
+        #info {
+            overflow: hidden;
+            overflow-y: scroll;
         }
 
         .offsite {
@@ -843,7 +872,83 @@
                     <div class="content">
                         <div class="content-contain">
                             <section class="tabcontent" id="info">
-                                hi
+                                <dl>
+                                    <dt>
+                                        <img src="assets/crown3.png"> basic info <img src="assets/crown3.png">
+                                    </dt>
+                                    <dd>
+                                        <ul>
+                                            <li>
+                                                <img src="assets/cat.gif"> <b>helios</b>, <b>esu</b>, sunny
+                                            </li>
+                                            <li>
+                                                <img src="assets/cat.gif"> <b>he/him</b>, <b>they/them</b>, any
+                                            </li>
+                                            <li>
+                                                <img src="assets/cat.gif"> ↑15, ↓18
+                                            </li>
+                                            <li>
+                                                <img src="assets/cat.gif"> aroace, nonbinary male
+                                            </li>
+                                            <li>
+                                                <img src="assets/cat.gif"> seasian
+                                            </li>
+                                            <li>
+                                                <img src="assets/cat.gif"> <a
+                                                    href="https://pronouns.cc/@heliosxd" target="_blank">semi-extended?? <i
+                                                        class="fa-solid fa-arrow-up-right-from-square offsite"></i></a>
+                                            </li>
+                                        </ul>
+                                    </dd>
+                                    <br>
+                                    <img src="assets/amane.gif"> <img src="assets/mikoto.gif"><img
+                                        src="assets/haruka.gif"> <img src="assets/muu.gif">
+                                    <br>
+                                    <br>
+                                    <dt>
+                                        <img src="assets/headphones.gif" /> whats this for?
+                                    </dt>
+                                    <dd>
+                                        honestly i don't really know either LOL i wanted to make a type of biolink for
+                                        my discord but i didnt want to use services that already provide that so
+                                        i go ahead and went to make one with the use of html/css and host it on github
+                                        pages including a free custom domain. additionally this is a site for me to
+                                        practice my html/css skills and experiment with web design yay. i know i already have my own site which is
+                                        the main face but whats the harm in making another one? and im not comfortable
+                                        with publicizing the main site yet so im displaying this for now. (if you
+                                        already know
+                                        my main site i'd appreciate if you don't go around spreading it without my
+                                        knowledge and permission, thank you)
+                                        <br>
+                                        <br>
+                                        this was initially fuchi sunao-themed, hence the fuchi domain name, but i geeked
+                                        out and made it mikoto
+                                        kayano-themed woops
+                                    </dd>
+                                </dl>
+                                <br>
+                                <dl>
+                                    <dt>
+                                        sourced assets/codes
+                                    </dt>
+                                    <dd>
+                                        <a href="https://www.tumblr.com/shakingstarss/804743231547080704/milgram-blinkies-pt-3"
+                                            target="_blank">shakingstarrs <i
+                                                class="fa-solid fa-arrow-up-right-from-square offsite"></i></a>, <a
+                                            href="https://scripted.neocities.org" target="_blank">scripted <i
+                                                class="fa-solid fa-arrow-up-right-from-square offsite"></i></a>, <a
+                                            href="https://www.tumblr.com/shinjirx/769217484172722176/hisivan-merry-christmas-interact-credit-to"
+                                            target="_blank">shinjirx <i
+                                                class="fa-solid fa-arrow-up-right-from-square offsite"></i></a>,
+                                        <a href="https://renry.co/border" target="_blank">border <i
+                                                class="fa-solid fa-arrow-up-right-from-square offsite"></i></a>,
+                                        <a href="https://rentry.co/rsrcs" target="_blank">rsrcs <i
+                                                class="fa-solid fa-arrow-up-right-from-square offsite"></i></a>,
+                                        <a href="https://www.tumblr.com/idolyuri/789786998170927104/milgram-project-oshi-stamps-stamp-border-credit"
+                                            target="_blank">idolyuri <i
+                                                class="fa-solid fa-arrow-up-right-from-square offsite"></i></a>
+                                    </dd>
+                                </dl>
                             </section>
 
                             <section class="tabcontent" id="now">
