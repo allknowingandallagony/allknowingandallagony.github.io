@@ -50,7 +50,6 @@ body {
 
 }
 
-
 h1 {
     font-weight: normal;
     margin-bottom: 5px;
@@ -71,6 +70,12 @@ h1>b {
     width: 400px;
     height: 100%;
 }
+
+.container-1 {
+    padding-right: 0;
+    padding-left: 20px;
+}
+
 .text{
     border: 20px solid;
     border-image: url(assets/borderr.png) 50 round;
